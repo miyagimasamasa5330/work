@@ -1,0 +1,68 @@
+@charset "UTF-8";
+
+/* 初期設定 */
+html{
+  font-size: 100%;
+}
+
+body{
+  font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;
+}
+
+li{
+  list-style: none;
+}
+
+a{
+  text-decoration: none;
+  color: #000;
+}
+
+body{
+  background-color: #ffffff;
+  font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;
+  color:#333333;
+}
+
+.h2-setting{
+  font-size: 1.125rem;
+  text-align: center;
+}
+/* ヘッダー */
+
+.header{
+  padding:3.75rem 0 1rem 0.625rem;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.logo{
+  max-width: 180px;
+  width: 100px;
+}
+
+.logo{
+  width: 100%;
+  height:auto;
+}
+
+/* ヒーロー */
+.hero{
+  margin-bottom: 3.75rem;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto 3.75rem;
+}
+
+.hero img{
+  width: 100%;
+  height: auto;
+}
+
+
+
+@media(min-width:1024px){
+
+
+}

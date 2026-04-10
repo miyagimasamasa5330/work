@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+  <meta charset="UTF-8">
+  <title>ホーム｜ぎっちょす通信</title>
+
+<!-- OGP -->
+  <meta name="Description" content="ぎっちょす通信は迅速丁寧な対応を心がけています。">
+  <meta property="og:url" content="https://miyagi-seibutsu.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ホーム｜ぎっちょす通信">
+  <meta property="og:description" content="ぎっちょす通信は迅速丁寧な対応を心がけています。">
+  <meta property="og:site_name" content="ホーム｜ぎっちょす通信">
+  <meta property="og:image" content="https://miyagi-masamasa.her.jp/img/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:description" content="ぎっちょす通信は迅速丁寧な対応を心がけています。">
+  <meta name="twitter:image:src" content="https://miyagi-masamasa.her.jp/img/logo.png">
+
+
+  <!-- fabocon/webclipicon -->
+  <link rel="icon" type="image/png" sizes="32x33" href="./img/logo.png">
+  <link rel="apple-touch-icon" href="./img/logo.png">
+
+  <!-- googlefont -->
+  <!-- Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Dancing Script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/ress.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- js -->
+  <!-- <script type="module" src="./js/pass.js"></script> -->
+  <script src="./js/hamburger.js" type="module"></script>
+  <script src="./js/animation.js" type="module"></script>
+  <script src="./js/accordion.js" type="module"></script>
+  </head>
+
+  <body>
+    <!-- ヘッダー -->
+    <header class="header">
+      <section class="logo">
+        <div class="logo-img">
+          <img src="img/logo.png" alt="ロゴ">
+        </div>
+          <h1>ぎっちょす通信</h1>
+      </section>
+    </header>
+
+    <main>
+      <section class="news">
+        <h2 class="h2-setting">News</h2>
+        <iframe class="news-iframe" src="./news.html"></iframe>
+      </section>
+
+      <!-- about -->
+    <article>
+      <section class="about">
+        <h2 class="h2-setting">ぎっちょす通信について</h2>
+        <p>このサイトは、ぎっちょす通信がこれまで手がけたWebサイトや、デザインカンプをもとに制作したコーディング実績を掲載しているポートフォリオサイトです。
+        <br>高品質なサイトを、できるだけ身近な価格でご提供したいという思いから運営しています。
+        <br>ご興味をお持ちいただけましたら、ぜひお気軽にお問い合わせください。
+        </p>
+      </section>
+    </article>
+
+    <!-- ポートフォリオサイト -->
+    <article>
+      <section class="portfolio">
+        <h2 class="h2-setting">ポートフォリオ</h2>
+        <table>
+          <tr>
+            <th>納品作品</th>
+            <th>模写コーディング</th>
+          </tr>
+          <tr>
+            <td><a href="https://www.miyagi-seibutsu.com/">宮城生物塾様</a> </td>
+            <td><a href="../code_jump/lesson1/index.html">Code Jump入門編01</a> </td>
+          </tr>
+
+          <tr>
+            <td></td>
+            <td><a href="../code_jump/lesson2/index.html">Code Jump入門編02</a> </td>
+          </tr>
+
+        </table>
+        <p>模写コーディングは、デザインカンプをもとに構造やレイアウトを理解しながら、自身でコーディングを行っています。</p>
+        <a href="https://github.com/miyagimasamasa5330">Git Hubでソースを公開しています。</a>
+      </section>
+    </article>
+
+    <article>
+    <section class="contact">
+      <h2 class="h2-setting">お問い合わせ</h2>
+      <p>何でもお気軽にお問い合わせください。<br>迅速丁寧に対応いたします。</p>
+      <div class="contact-form">
+                  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+            <form action="./php/contact.php" method="post" id="contactForm">
+                <div class="form-group-name">
+                  <label for="name">お名前</label>
+                  <input type="text" name="name" id="name" placeholder="名字　名前" required>
+                </div>
+
+                <div class="form-group-mail">
+                  <label for="email">メールアドレス</label>
+                  <input type="email" name="email" id="email" placeholder="XXXX@XXX.XX" required>
+                </div>
+
+                <div class="form-group-content">
+                  <label for="message">お問い合わせ内容</label>
+                  <textarea name="message" id="message" placeholder="お問い合わせ内容を入力してください" required minlength="1"></textarea>
+                </div>
+
+                  <div class="g-recaptcha" data-sitekey="6LcoCacsAAAAAFyCxfb2B4ap0FftsLxC4XeV42Br"></div>
+                  <button type="submit">無料で相談する</button>
+                </form>
+            </div>
+      </section>
+    </article>
+    </main>
+
+    <footer class="footer">
+      <small>&copy;ぎっちょす通信</small>
+    </footer>
+  </body>
+</html>

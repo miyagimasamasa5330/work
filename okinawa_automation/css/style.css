@@ -1,0 +1,271 @@
+@charset "UTF-8";
+
+html{
+  font-size: 100%;
+}
+
+body{
+  font-family: "Noto Sans JP", sans-serif;
+}
+a{
+  color: #000;
+  text-decoration: none;
+}
+li{
+  list-style: none;
+}
+
+/* ヘッダー部 */
+
+/* ヘッダー部画像 */
+.header{
+  position: relative;
+  width: 100%;
+}
+
+.kv-container{
+  position: relative;
+  top: 0;
+  left: 0;
+  max-width: 1920px;
+  aspect-ratio: 16/9;
+  margin: auto;
+  overflow: hidden;
+}
+
+.kv-track img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.kv-container::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.kv-track{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.kv-track img{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center;
+}
+
+.kv-btn{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 64px;
+  border: none;
+  color: #fff;
+  font-size: 3rem;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.kv-btn.prev{
+  left:10px;
+}
+
+.kv-btn.next{
+  right:10px;
+}
+
+/* ヘッダー部ロゴ */
+.logo{
+  position: absolute;
+  top: 5%;
+  left: 5%;
+}
+
+.logo>h1{
+  color: #fff;
+  font-size: clamp(0.75rem,2vw,1.5rem);
+}
+
+.logo>h1::after{
+  display: block;
+  content: "";
+  width: 100%;
+  max-width: 150px;
+  height: 3px;
+  margin: 0.5rem auto;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    #fff 20%,
+    #fff 50%,
+    #fff 20%,
+    transparent 100%
+      );
+}
+
+.logo>h2{
+  color: #fff;
+  font-size: clamp(0.5rem,2vw,1.0rem);
+  letter-spacing:0.1rem;
+}
+/* ハンバーガーメニューの設定 */
+  .hamburger-menu{
+    position: absolute;
+    top: 0;
+    left: 100%;
+    overflow: hidden;
+    width: 100%;
+    padding: 1rem 0;
+    background-color: rgba(75, 83, 139, 0.4);
+    transition: all 0.5s ease;
+  }
+
+  .hamburger-menu-active{
+    left: 0;
+  }
+
+  .hamburger-menu-list{
+    text-align: center;
+    font-size: 2rem;
+  }
+
+  .hamburger-menu-list a{
+    color: #fff;
+  }
+
+  .hamburger-button{
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    z-index: 50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    width: 40px;
+    height: 40px;
+    line-height: 0.8;
+    padding: 0;
+    color: #fff;
+    border: 2px solid #fff;
+    }
+
+  .hamburger-button-close{
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    z-index: 50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    width: 40px;
+    height: 40px;
+    line-height: 0.8;
+    padding: 0;
+    color: #fff;
+    border: 2px solid #fff;
+    }
+
+    /* キャッチコピー */
+    .catch-copy{
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      width:80%;
+      margin: 0 auto;
+      z-index: 100;
+      color: #fff;
+      font-size:clamp(1.5rem,4vw,6rem);
+    }
+    .catch-copy p:first-child{
+      text-align: left;
+    }
+
+    .catch-copy p:last-child{
+      text-align: right;
+    }
+
+    .test{
+      height: 1000px;
+    }
+
+    /* フッター */
+    .cta{
+      display: flex;
+      justify-content: center;
+      position: fixed;
+      bottom: 100vh;
+      left: 0;
+      width: 100%;
+      z-index: 200;
+    }
+
+    .cta a:first-child{
+      width: 25%;
+      padding: 1.5rem 0;
+      text-align: center;
+      color: #fff;
+      background-color: #1e2a44 ;
+    }
+
+    .cta a:last-child{
+      width: 25%;
+      padding: 1.5rem 0;
+      text-align: center;
+      color: #000;
+      background-color: #fff;
+    }
+@media (min-width: 768px){
+  /* ヘッダー画像 */
+  .kv-container{
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .kv-btn{
+    font-size: 5rem;
+    width: 30px;
+    height: 80px;
+  }
+
+  /* ヘッダーロゴ */
+.logo{
+  top:2.5%;
+  left: 2.5%;
+}
+
+/* ハンバーガーメニュー */
+.hamburger-button,.hamburger-button-close{
+  display: none;
+}
+
+.hamburger-menu{
+  display: flex;
+  position: absolute;
+  top: 5%;
+  right: 10%;
+  left: auto;
+  width: auto;
+  padding: 0;
+  background-color: transparent;
+}
+
+.hamburger-menu-list{
+  display: flex;
+  font-size: clamp(0.5rem,2vw,1.5rem);
+  column-gap: 1.5rem;
+}
+}

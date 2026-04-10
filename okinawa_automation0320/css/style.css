@@ -1,0 +1,463 @@
+@charset "UTF-8";
+
+html{
+  font-size: 100%;
+}
+
+body{
+  font-family: "Noto Sans JP", sans-serif;
+}
+a{
+  color: #000;
+  text-decoration: none;
+}
+li{
+  list-style: none;
+}
+
+/* ヘッダー部 */
+
+/* ヘッダー部画像 */
+.header{
+  position: relative;
+  width: 100%;
+}
+
+.kv-container{
+  position: relative;
+  top: 0;
+  left: 0;
+  max-width: 1920px;
+  aspect-ratio: 16/9;
+  margin: auto;
+  overflow: hidden;
+}
+
+.kv-track{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.kv-track img{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center;
+}
+
+.kv-container::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+
+.kv-btn{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 64px;
+  border: none;
+  color: #fff;
+  font-size: 3rem;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.kv-btn.prev{
+  left:10px;
+}
+
+.kv-btn.next{
+  right:10px;
+}
+
+/* ヘッダー部ロゴ */
+.logo{
+  position: absolute;
+  top: 5%;
+  left: 5%;
+}
+
+.logo>h1{
+  color: #fff;
+  font-size: clamp(0.75rem,2vw,1.5rem);
+}
+
+.logo>h1::after{
+  display: block;
+  content: "";
+  width: 100%;
+  max-width: 150px;
+  height: 3px;
+  margin: 0.5rem auto;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    #fff 20%,
+    #fff 50%,
+    #fff 20%,
+    transparent 100%
+      );
+}
+
+.logo>h2{
+  color: #fff;
+  font-size: clamp(0.5rem,2vw,1.0rem);
+  letter-spacing:0.1rem;
+}
+
+/* ハンバーガーメニューの設定 */
+  .hamburger-menu{
+    position: fixed;
+    top: 0;
+    left: 100%;
+    width: 100vw;
+    height: 100vh;
+    z-index: 30;
+    background-color: rgba(4, 0, 0,0.9);
+    transition: all 0.6s;
+    visibility: hidden;
+    opacity: 0;
+  }
+
+  .hamburger-menu-active{
+    left: 0;
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .hamburger-menu-list{
+    text-align: center;
+    font-size: 2rem;
+  }
+
+  .hamburger-menu-list a{
+    color: #fff;
+  }
+
+  .hamburger-button{
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    z-index: 40;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    width: 40px;
+    height: 40px;
+    line-height: 0.8;
+    padding: 0;
+    color: #fff;
+    border: 2px solid #fff;
+    }
+
+  .hamburger-button-close{
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    z-index: 40;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    width: 40px;
+    height: 40px;
+    line-height: 0.8;
+    padding: 0;
+    color: #fff;
+    border: 2px solid #fff;
+    }
+
+    /* メニュー開いた時 */
+    .menu-open .hamburger-button{
+      display: none;
+    }
+
+    .menu-open .hamburger-button-close{
+      display: flex;
+    }
+
+    /* キャッチコピー */
+    .catch-copy{
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      width:80%;
+      margin: 0 auto;
+      z-index: 20;
+      color: #fff;
+      font-size:clamp(1.5rem,4vw,6rem);
+    }
+    .catch-copy p:first-child{
+      text-align: left;
+    }
+
+    .catch-copy p:last-child{
+      text-align: right;
+    }
+    /* バナー */
+    .banar{
+      width: auto;
+      height: 80px;
+      margin: 1rem;
+      cursor: pointer;
+    }
+
+    .banar img{
+      width: 100%;
+      height: 100%;
+    }
+    .test{
+      height: 1000px;
+    }
+
+    /* 新着情報 */
+    .news h2{
+      text-align: center;
+      font-weight: 100;
+      font-size: clamp(1rem,2vw,2rem);
+    }
+
+    .news h2::after{
+      content: "";
+      display: block;
+      margin:0 1rem;
+      background-image: url(../img/under_bar.png);
+      width: auto;
+      height: 8px;
+      background-position: center;
+      background-size: contain;
+      background-repeat: repeat-x;
+    }
+
+    .news-p{
+      width: 400px;
+    }
+    .news iframe{
+      padding: 0.5rem 1rem;
+      width: 100%;
+      height: auto;
+    }
+
+    /* 本文 */
+    .article{
+      background-color: #efefef;
+      max-width: 1080px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 1rem 0.5rem;
+    }
+
+    .wrapper{
+      background-color: #efefef;
+      padding: 1rem 0.5rem;
+    }
+
+    .job{
+      display: flex;
+      align-items: center;
+      column-gap: 0.5rem;
+    }
+
+    .circle1{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background-color: #6ec1e4;
+    }
+
+    .job2{
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      flex-direction: row-reverse;
+      column-gap: 0.5rem;
+      margin-top: 2rem;
+    }
+
+    .circle2{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background-color: #1e2a44;
+    }
+
+    .job3{
+        display: flex;
+        align-items: center;
+        column-gap: 0.5rem;
+        margin-top: 2rem;
+        }
+
+    .circle3{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background-color: #9FD9C7;
+    }
+
+    /* フッター */
+    .footer{
+      width: 100%;
+      height: 246px;
+      padding: 1rem 0rem 3rem 0rem;
+    }
+
+    .footer>p{
+      text-align: center;
+      font-size: 1.5rem;
+    }
+
+    .company-total{
+      display: flex;
+      justify-content: center;
+      column-gap: 1.0rem;
+      margin-bottom: 1rem;
+    }
+
+    .company3{
+      display: none;
+    }
+
+    .small{
+      text-align: center;
+    }
+    .minsa{
+      width: auto;
+      height: 8px;
+      background-image: url(../img/under_bar.png);
+      background-position: center;
+      background-size: contain;
+      background-repeat: repeat-x;
+    }
+
+    .cta{
+      display: flex;
+      justify-content: center;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100vw;
+      z-index: 200;
+    }
+
+    .cta a:first-child{
+      width: calc(100vw / 2);
+      padding: 1.5rem 0;
+      text-align: center;
+      color: #fff;
+      border: 1px solid #1e2a44;
+      background-color: #1e2a44 ;
+    }
+
+    .cta a:last-child{
+      width: calc(100vw / 2);
+      padding: 1.5rem 0;
+      text-align: center;
+      color: #000;
+      border: 1px solid #000;
+      background-color: #fff;
+    }
+@media (min-width: 768px){
+  /* ヘッダー画像 */
+  .kv-container{
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .kv-btn{
+    font-size: 5rem;
+    width: 30px;
+    height: 80px;
+  }
+
+  /* ヘッダーロゴ */
+.logo{
+  top:2.5%;
+  left: 2.5%;
+}
+
+/* ハンバーガーメニュー */
+.hamburger-button,.hamburger-button-close{
+  display: none!important;
+}
+
+.hamburger-menu{
+  display: flex;
+  position: absolute;
+  top: 5%;
+  right: 10%;
+  left: auto;
+  width: auto;
+  padding: 0;
+  background-color: transparent;
+  visibility: visible;
+  opacity: 1;
+}
+
+.hamburger-menu-list{
+  display: flex;
+  font-size: clamp(0.5rem,2vw,1.5rem);
+  column-gap: 1.5rem;
+}
+
+ /* バナー */
+    .banar{
+      width: auto;
+      height: 215px;
+      margin: 4rem;
+      cursor: pointer;
+    }
+/* 新着情報 */
+    .news h2::after{
+      margin: 0 4rem;
+    }
+
+    .news iframe{
+      padding: 0.5rem 4rem;
+      width: 100%;
+      height: auto;
+    }
+/* 本文 */
+    .circle1{
+      width: 230px;
+      height: 230px;
+    }
+
+    .circle2{
+      width: 230px;
+      height: 230px;
+      }
+
+    .circle3{
+      width: 230px;
+      height: 230px;
+    }
+
+    .company-total{
+      column-gap: 2rem;
+    }
+    .company3{
+      display: flex;
+      column-gap: 1rem;
+    }
+}
