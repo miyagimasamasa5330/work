@@ -50,7 +50,7 @@ if (!empty($errors)) {
 // =====================
 // reCAPTCHAチェック
 // =====================
-$secretKey = "6LcoCacsAAAAANCugpYzpJ7p3cecYM1fBHHTS5oQ";
+$secretKey = "6LeQlbEsAAAAAMfdyqIGeFxfB85X1C8iadoSkcXO";
 $recaptchaResponse = $_POST["g-recaptcha-response"] ?? "";
 
 if ($recaptchaResponse === '') {
@@ -84,7 +84,7 @@ if (!$resultJson->success) {
 // =====================
 // メール送信
 // =====================
-$to = 'info@miyagi-masamasa.her.jp';
+$to = 'postmaster@masa-portforio.sakura.ne.jp';
 $subject = '【お問い合わせ】ホームページより';
 
 $body = <<<EOT
@@ -104,7 +104,7 @@ EOT;
 $body = mb_convert_encoding($body, "ISO-2022-JP", "UTF-8");
 
 $headers = "";
-$headers .= "From: 	info@miyagi-masamasa.her.jp\r\n";
+$headers .= "From: 	postmaster@masa-portforio.sakura.ne.jpr\n";
 $headers .= "Reply-To: {$email}\r\n";
 $headers .= "Content-Type: text/plain; charset=ISO-2022-JP\r\n";
 $headers .= "Content-Transfer-Encoding: 7bit\r\n";
